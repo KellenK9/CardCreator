@@ -65,6 +65,12 @@
         "description": "[PASSIVE] Any card sent to Grave is shuffled into the Deck instead.",
         "type": "water",
         "artwork": ".png"
+    },
+    {
+        "card_name": "Hopper Huddle",
+        "description": "[ACTIVATED] If this card is equipped to a 'Hopper' Champion: Add 1+ 'Hopper' cards from Grave to Hand then you can Destroy this card and Deal 10 damage to a Champion.",
+        "type": "Earth",
+        "artwork": ".png"
     }
 ]
 }
