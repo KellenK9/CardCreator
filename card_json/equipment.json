@@ -26,7 +26,7 @@
     },
     {
         "card_name": "Roots of Renewal",
-        "description": "[ACTIVATED] Add 1 Earth Equipment other than 'Roots of Renewal' from Grave to Hand.",
+        "description": "[ACTIVATED] Add 1 Earth Equipment (excluding 'Roots of Renewal') from your Grave to the Hand.",
         "type": "earth",
         "artwork": "roots_of_renewal.png"
     },
@@ -44,13 +44,13 @@
     },
     {
         "card_name": "Gambit",
-        "description": "[ACTIVATED] Flip a coin. If heads: Deal 30 damage to a Champion. If tails: Deal 20 damage to this Champion.",
+        "description": "[ACTIVATED] Flip a coin; If heads: Deal 30 damage to a Champion; If tails: Deal 20 damage to this Champion.",
         "type": "fire",
         "artwork": "gambit.png"
     },
     {
         "card_name": "Greedy Rage",
-        "description": "[TRIGGER] When an Equipment equipped to this Champion (excluding 'Greedy Rage') is sent to the Grave: Deal 10 damage to a Champion.",
+        "description": "[TRIGGER] If 1 Equipment equipped to this Champion (excluding 'Greedy Rage') is sent to the Grave: Deal 10 damage to a Champion.",
         "type": "fire",
         "artwork": "greedy_rage.png"
     },
@@ -68,7 +68,7 @@
     },
     {
         "card_name": "Tidal Wave",
-        "description": "[ACTIVATED] Deal 40 damage to a Champion then Destroy all cards equipped to this Champion.",
+        "description": "[ACTIVATED] Deal 40 damage to a Champion then Destroy all Equipment equipped to this Champion.",
         "type": "water",
         "artwork": "tidal_wave.png"
     },
@@ -80,19 +80,19 @@
     },
     {
         "card_name": "Quarter Pillar of the Sky",
-        "description": "[PASSIVE] While you control 4 'Quarter Pillar of the Sky’s: you win the game.",
+        "description": "[PASSIVE] While you control 4 copies of 'Quarter Pillar of the Sky': you win the game.",
         "type": "air",
         "artwork": "quarter_pillar_of_the_sky.png"
     },
     {
         "card_name": "Angel Recall",
-        "description": "[ACTIVATED] Shuffle 5 Air Equipment from your Grave into Deck then Draw a card.",
+        "description": "[ACTIVATED] Shuffle 5 Air Equipment from your Grave into the Deck then Draw 1 card.",
         "type": "air",
         "artwork": "angel_recall.png"
     },
     {
         "card_name": "Wings of the Next Angel",
-        "description": "[ACTIVATED] If you have 3 copies of ‘Wings of the Next Angel’ in Grave: Deal 10 damage to each enemy Champion.",
+        "description": "[ACTIVATED] If you have 3 copies of 'Wings of the Next Angel' in your Grave: Deal 10 damage to each enemy Champion.",
         "type": "air",
         "artwork": "wings_of_the_next_angel.png"
     },
@@ -104,19 +104,19 @@
     },
     {
         "card_name": "Shallow Grave",
-        "description": "[ACTIVATED] Send 1 Earth Equipment from Deck to Grave then Destroy this card.",
+        "description": "[ACTIVATED] Send 1 Earth Equipment from your Deck to the Grave then Destroy this card.",
         "type": "earth",
         "artwork": "shallow_Grave.png"
     },
     {
         "card_name": "Fireball Summoning",
-        "description": "[ACTIVATED] Add 1 'Fireball' from Deck or Grave to Hand.",
+        "description": "[ACTIVATED] Add 1 copy of 'Fireball' from your Deck or Grave to the Hand.",
         "type": "fire",
         "artwork": "fireball_summoning.png"
     },
     {
         "card_name": "Vengeful Rage",
-        "description": "[ACTIVATED] Deal 10 damage to each enemy Champion then Destroy this card if you control multiple Champions.",
+        "description": "[ACTIVATED] Deal 10 damage to each enemy Champion then if you control 2+ Champions: Destroy this card.",
         "type": "fire",
         "artwork": "vengeful_rage.png"
     },
@@ -128,13 +128,13 @@
     },
     {
         "card_name": "Raging Sea of the East",
-        "description": "[ACTIVATED] Deal 10 damage to each enemy Champion then Destroy this card and Add ‘Raging Sea of the West’ from Grave to Hand.",
+        "description": "[ACTIVATED] Deal 10 damage to each enemy Champion then Destroy this card and Add 1 copy of 'Raging Sea of the West' from your Grave to the Hand.",
         "type": "water",
         "artwork": "raging_sea_of_the_east.png"
     },
     {
         "card_name": "Raging Sea of the West",
-        "description": "[ACTIVATED] Heal 10 damage from each of your Champions then Destroy this card and Add ‘Raging Sea of the East’ from Grave to Hand.",
+        "description": "[ACTIVATED] Heal 10 damage from each of your Champions then Destroy this card and Add 1 copy of 'Raging Sea of the East' from your Grave to the Hand.",
         "type": "water",
         "artwork": "raging_sea_of_the_west.png"
     },
@@ -146,13 +146,13 @@
     },
     {
         "card_name": "Siren's Echo Mk. IV",
-        "description": "[ACTIVATED] Deal 20 damage to a Champion and Return this card to Hand.",
+        "description": "[ACTIVATED] Deal 20 damage to a Champion and Return this card to the Hand.",
         "type": "water",
         "artwork": "sirens_echo_mkIV.png"
     },
     {
         "card_name": "Crimson Cataclysm",
-        "description": "[ACTIVATED] Deal 20 damage to a Champion then Destroy this card. [TRIGGER] If this card is destroyed: Add 1 'Crimson Cataclysm' from Deck to Hand.",
+        "description": "[ACTIVATED] Deal 20 damage to a Champion then Destroy this card. [TRIGGER] If this card is destroyed: Add 1 copy of 'Crimson Cataclysm' from your Deck to the Hand.",
         "type": "fire",
         "artwork": "crimson_cataclysm.png"
     },
@@ -170,55 +170,55 @@
     },
     {
         "card_name": "Explosive Piñata",
-        "description": "[TRIGGER] If this card is Discarded or Destroyed: you can Destroy 1 Air Equipment you control then Draw 2 cards.",
+        "description": "[TRIGGER] If this card is discarded or destroyed: you can Destroy 1 Air Equipment you control then Draw 2 cards.",
         "type": "air",
         "artwork": "explosive_pinata.png"
     },
     {
         "card_name": "Memory of the Tides",
-        "description": "[ACTIVATED] Destroy this card then Add 1 'Tidal Wave' from Grave to Hand. [TRIGGER] If this card is destroyed: Deal 20 damage to a Champion.",
+        "description": "[ACTIVATED] Destroy this card then Add 1 copy of 'Tidal Wave' from your Grave to the Hand. [TRIGGER] If this card is destroyed: Deal 20 damage to a Champion.",
         "type": "water",
         "artwork": "memory_of_the_tides.png" 
     },
     {
         "card_name": "Withering Thorns",
-        "description": "[ACTIVATED] Return 1 'Vital Bloom' from your Field to Hand then Deal 10 damage to this Champion and 40 damage to a Champion.",
+        "description": "[ACTIVATED] Return 1 copy of 'Vital Bloom' from your Field to the Hand then Deal 10 damage to this Champion and Deal 40 damage to a Champion.",
         "type": "earth",
         "artwork": "withering_thorns.png"
     },
     {
         "card_name": "Vital Bloom",
-        "description": "[ACTIVATED] Return 1 'Withering Thorns' from your Field to Hand then Heal 20 damage from this Champion.",
+        "description": "[ACTIVATED] Return 1 copy of 'Withering Thorns' from your Field to the Hand then Heal 20 damage from this Champion.",
         "type": "earth",
         "artwork": "vital_bloom.png"
     },
     {
         "card_name": "Catalytic Converter",
-        "description": "[ACTIVATED] Destroy 1 'Catalyst Orb' you control then Heal 20 damage from the Champion that was equipped with that 'Catalyst Orb'.",
+        "description": "[ACTIVATED] Destroy 1 copy of 'Catalyst Orb' you control then Heal 20 damage from the Champion that was equipped with that 'Catalyst Orb'.",
         "type": "earth",
         "artwork": "catalytic_converter.png"
     },
     {
         "card_name": "Grenad'o'pult",
-        "description": "[ACTIVATED] Destroy every 'Grenade' you control and Deal 30 damage to a Champion for each 'Grenade' destroyed.",
+        "description": "[ACTIVATED] Destroy all copies of 'Grenade' you control and Deal damage to a Champion equal to 30 X the number of copies of 'Grenade' destroyed.",
         "type": "earth",
         "artwork": "grenad'o'pult.png"
     },
     {
         "card_name": "Accelerating Particle",
-        "description": "[ACTIVATED] If you control another 'Accelerating Particle': Destroy all Equipment on the Field. [PASSIVE] May be equipped to any Slot.",
+        "description": "[ACTIVATED] If you control 2+ copies of 'Accelerating Particle': Destroy all Equipment on the Field. [PASSIVE] May be equipped to any Slot.",
         "type": "fire",
         "artwork": "accelerating_particle.png"
     },
     {
         "card_name": "Bloodrite",
-        "description": "[ACTIVATED] Return this card to the Hand and Destroy 1 Equipment equipped to this Champion then Deal 40 damage to a Champion. [TRIGGER] If this card is destroyed by the effect of 'Bloodrite': Return it to the Hand.",
+        "description": "[ACTIVATED] Return this card to the Hand and Destroy 1 Equipment equipped to this Champion then Deal 40 damage to a Champion. [TRIGGER] If this card is destroyed by the effect of 'Bloodrite': Return this card to the Hand.",
         "type": "fire",
         "artwork": "bloodrite.png"
     },
     {
         "card_name": "Droplet",
-        "description": "[ACTIVATED] Destroy all Equipment equipped to this Champion then Deal 10 damage to each enemy Champion. [TRIGGER] If this card is destroyed: you can Add any number of 'Droplet' from Deck to Hand.",
+        "description": "[ACTIVATED] Destroy all Equipment equipped to this Champion then Deal 10 damage to each enemy Champion. [TRIGGER] If this card is destroyed: you can Add any number of copies of 'Droplet' from your Deck to the Hand.",
         "type": "water",
         "artwork": "droplet.png"
     },
@@ -230,13 +230,13 @@
     },
     {
         "card_name": "Firestorm",
-        "description": "[ACTIVATED] Shuffle 4 ‘Fireball’ from your Grave into Deck then Deal 40 damage to a Champion.",
+        "description": "[ACTIVATED] Shuffle 4 copies of 'Fireball' from your Grave into the Deck then Deal 40 damage to a Champion.",
         "type": "fire",
         "artwork": "firestorm.png"
     },
     {
         "card_name": "Spirit of Eurydice",
-        "description": "[ACTIVATED] Send 1 ‘Spirit of Eurydice’ from Deck to Grave then Deal 20 damage to a Champion.",
+        "description": "[ACTIVATED] Send 1 copy of 'Spirit of Eurydice' from your Deck to the Grave then Deal 20 damage to a Champion.",
         "type": "earth",
         "artwork": "spirit_of_eurydice.png"
     },
@@ -266,13 +266,13 @@
     },
     {
         "card_name": "Hermes' Sandals",
-        "description": "[TRIGGER] When this Champion takes damage: Draw 1 card then Discard 1 card.",
+        "description": "[TRIGGER] If this Champion takes damage: Draw 1 card then Discard 1 card.",
         "type": "air",
         "artwork": "hermes_sandals.png"
     },
     {
         "card_name": "Curse of the Oracle",
-        "description": "[ACTIVATED] Declare 'Spell' or 'Equipment' then your opponent draws a card and reveals it and if you called it correctly: Deal 60 damage to a Champion and Destroy this card.",
+        "description": "[ACTIVATED] Declare 'Spell' or 'Equipment' then your opponent draws 1 card and reveals it and if you called its type: Deal 60 damage to a Champion and Destroy this card.",
         "type": "air",
         "artwork": "curse_of_the_oracle.png"
     },
@@ -284,19 +284,19 @@
     },
     {
         "card_name": "Washed Out to Sea",
-        "description": "[ACTIVATED] Shuffle 1 'Washed Out to Sea' from your Grave into Deck then Shuffle 1 Equipment from the Field into the Deck.",
+        "description": "[ACTIVATED] Shuffle 1 copy of 'Washed Out to Sea' from your Grave into the Deck then Shuffle 1 Equipment from the Field into the Deck.",
         "type": "water",
         "artwork": "washed_out_to_sea.png"
     },
     {
         "card_name": "Frostfire Conduit",
-        "description": "[ACTIVATED] Deal 10 damage to this Champion and 20 damage to a Champion. [PASSIVE] May be equipped to a Water Slot.",
+        "description": "[ACTIVATED] Deal 10 damage to this Champion and Deal 20 damage to a Champion. [PASSIVE] May be equipped to a Water Slot.",
         "type": "fire",
         "artwork": "frostfire_conduit.png"
     },
     {
         "card_name": "Sword of Damocles",
-        "description": "[ACTIVATED] Deal 20 damage to a Champion that was healed last turn.",
+        "description": "[ACTIVATED] Deal 20 damage to a Champion that was healed during your opponent's last turn.",
         "type": "fire",
         "artwork": "sword_of_damocles.png"
     },
@@ -308,7 +308,7 @@
     },
     {
         "card_name": "Popping Spores",
-        "description": "[ACTIVATED] Add 'Infection' from Grave to Hand. [TRIGGER] When this card is destroyed: Deal 10 damage to each enemy Champion.",
+        "description": "[ACTIVATED] Add 1 copy of 'Infection' from your Grave to the Hand. [TRIGGER] If this card is destroyed: Deal 10 damage to each enemy Champion.",
         "type": "earth",
         "artwork": "popping_spores.png"
     },
@@ -326,43 +326,43 @@
     },
     {
         "card_name": "Phoenix Feather",
-        "description": "[ACTIVATED] Equip 1 copy of 'Phoenix Feather' from Deck to a Champion.",
+        "description": "[ACTIVATED] Equip 1 copy of 'Phoenix Feather' from your Deck to a Champion.",
         "type": "fire",
         "artwork": "phoenix_feather.png"
     },
     {
         "card_name": "Centaur Battlehorn",
-        "description": "[TRIGGER] When this card is equipped: Draw 2 cards. [ACTIVATED] Destroy this card and Draw a card.",
+        "description": "[TRIGGER] If this card is equipped: Draw 2 cards. [ACTIVATED] Destroy this card and Draw 1 card.",
         "type": "earth",
         "artwork": "centaur_battlehorn.png"
     },
     {
         "card_name": "Lit Fuse",
-        "description": "[TRIGGER] When this card is equipped: Deal 20 damage to a Champion then Destroy this card.",
+        "description": "[TRIGGER] If this card is equipped: Deal 20 damage to a Champion then Destroy this card.",
         "type": "fire",
         "artwork": "lit_fuse.png"
     },
     {
         "card_name": "Tui",
-        "description": "[TRIGGER] When this card is equipped: you can Destroy 1 'Repun Kamuy' you control then Deal 20 damage to a Champion. [TRIGGER] When this card is destroyed: you can Add 1 'Repun Kamuy' from Grave to Hand.",
+        "description": "[TRIGGER] If this card is equipped: you can Destroy 1 copy of 'Repun Kamuy' you control then Deal 20 damage to a Champion. [TRIGGER] If this card is destroyed: you can Add 1 copy of 'Repun Kamuy' from your Grave to the Hand.",
         "type": "water",
         "artwork": "dolphin.png"
     },
     {
         "card_name": "Repun Kamuy",
-        "description": "[TRIGGER] When this card is equipped: you can Destroy 1 'Tui' you control then Deal 10 damage to each enemy Champion. [TRIGGER] When this card is destroyed: you can Add 1 'Tui' from Grave to Hand.",
+        "description": "[TRIGGER] If this card is equipped: you can Destroy 1 copy of 'Tui' you control then Deal 10 damage to each enemy Champion. [TRIGGER] If this card is destroyed: you can Add 1 copy of 'Tui' from your Grave to the Hand.",
         "type": "water",
         "artwork": "orca.png"
     },
     {
         "card_name": "Atlantean Scroll",
-        "description": "[TRIGGER] When this Champion is healed: Draw a card then Discard a card.",
+        "description": "[TRIGGER] If this Champion is healed: Draw 1 card then Discard 1 card.",
         "type": "water",
         "artwork": "atlantean_scroll.png"
     },
     {
         "card_name": "Zeus' Cookbook",
-        "description": "[ACTIVATED] If your opponent activated a spell last turn: you can Add 1 or more copies of that spell from Deck or Grave to Hand then Destroy this card.",
+        "description": "[ACTIVATED] If your opponent activated 1+ Spells last turn: you can Add 1+ copies of that Spell from your Deck or Grave to the Hand then Destroy this card.",
         "type": "air",
         "artwork": "zeus_cookbook.png"
     },
@@ -374,43 +374,43 @@
     },
     {
         "card_name": "Tengu's Fan",
-        "description": "[ACTIVATED] Destroy all Equipment equipped to this Champion then Deal 10 damage to each enemy Champion. [TRIGGER] If this card is discarded: you can Equip it to an Air Slot.",
+        "description": "[ACTIVATED] Destroy all Equipment equipped to this Champion then Deal 10 damage to each enemy Champion. [TRIGGER] If this card is discarded: you can Equip this card to an Air Slot.",
         "type": "air",
         "artwork": "tengus_fan.png"
     },
     {
         "card_name": "Merlin's Ghost",
-        "description": "[ACTIVATED] Destroy this card then Apply the effect of a Spell in either Grave.",
+        "description": "[ACTIVATED] Destroy this card then Apply the effect of 1 Spell in either Grave.",
         "type": "earth",
         "artwork": "merlins_ghost.png"
     },
     {
         "card_name": "Self-Destruct Button",
-        "description": "[ACTIVATED] Destroy this card then Deal 50 damage to a Champion. [TRIGGER] When this card is equipped: Destroy 1 Equipment equipped to this Champion.",
+        "description": "[ACTIVATED] Destroy this card then Deal 50 damage to a Champion. [TRIGGER] If this card is equipped: Destroy 1 Equipment equipped to this Champion.",
         "type": "fire",
         "artwork": "self_destruct_button.png"
     },
     {
         "card_name": "Ruby Gemstone",
-        "description": "[TRIGGER] When this card is destroyed: Add 1 'Gemstone' card from Grave to Hand.",
+        "description": "[TRIGGER] If this card is destroyed: Add 1 'Gemstone' card from your Grave to the Hand.",
         "type": "fire",
         "artwork": "ruby_gemstone.png"
     },
     {
         "card_name": "Sapphire Gemstone",
-        "description": "[TRIGGER] When this card is destroyed: Heal 10 damage from a Champion then Deal 10 damage to a Champion for each Equipment destroyed this turn.",
+        "description": "[TRIGGER] If this card is destroyed: Heal 10 damage from a Champion then Deal damage to a Champion equal to 10 X the number of Equipment destroyed this turn.",
         "type": "water",
         "artwork": "sapphire_gemstone.png"
     },
     {
         "card_name": "Emerald Gemstone",
-        "description": "[TRIGGER] When this card is destroyed: Add 1 'Gemstone' card from Deck to Hand.",
+        "description": "[TRIGGER] If this card is destroyed: Add 1 'Gemstone' card from your Deck to the Hand.",
         "type": "earth",
         "artwork": "emerald_gemstone.png"
     },
     {
         "card_name": "Topaz Gemstone",
-        "description": "[TRIGGER] If this card would be destroyed: you can Destroy a 'Gemstone' card you control instead (excluding 'Topaz Gemstone') then Draw 1 card and Discard 1 card.",
+        "description": "[TRIGGER] If this card would be destroyed: you can Destroy 1 'Gemstone' card (excluding 'Topaz Gemstone') you control instead then Draw 1 card and Discard 1 card.",
         "type": "air",
         "artwork": "topaz_gemstone.png"
     },
@@ -422,73 +422,73 @@
     },
     {
         "card_name": "Roulette",
-        "description": "[ACTIVATED] Return this card to Hand then your opponent discards 1 random card from your Hand. [TRIGGER] If this card is discarded by 'Roulette': Draw a card then Discard 1+ cards and Deal 20 damage to a Champion for each.",
+        "description": "[ACTIVATED] Return this card to the Hand then your opponent discards 1 random card from your Hand. [TRIGGER] If this card is discarded by the effect of 'Roulette': Draw 1 card then Discard 1+ cards and Deal damage to a Champion equal to 20 X the number of cards discarded.",
         "type": "air",
         "artwork": "roulette.png"
     },
     {
         "card_name": "Quantum Kunai",
-        "description": "[ACTIVATED] Add 1 'Quantum Kunai' from Grave to Hand then Destroy this card and Deal 20 damage to a Champion or 10 damage to each enemy Champion.",
+        "description": "[ACTIVATED] Add 1 copy of 'Quantum Kunai' from your Grave to the Hand then Destroy this card and Deal 20 damage to a Champion or Deal 10 damage to each enemy Champion.",
         "type": "fire",
         "artwork": "quantum_kunai.png"
     },
     {
         "card_name": "One in the Chamber",
-        "description": "[ACTIVATED] Deal 40 damage to a Champion then flip this card facedown.",
+        "description": "[ACTIVATED] Deal 40 damage to a Champion then Flip this card facedown.",
         "type": "earth",
         "artwork": "one_in_the_chamber.png"
     },
     {
         "card_name": "Ocean's Vengeance",
-        "description": "[TRIGGER] When this Champion takes damage: you can Return this card to Hand and Deal 10 damage to each enemy Champion.",
+        "description": "[TRIGGER] If this Champion takes damage: you can Return this card to the Hand and Deal 10 damage to each enemy Champion.",
         "type": "water",
         "artwork": "oceans_vengeance.png"
     },
     {
         "card_name": "Thunderbird Crash",
-        "description": "[ACTIVATED] Deal 30 damage to this Champion and 40 damage to a Champion. [TRIGGER] When this Champion is defeated: Draw 2 cards.",
+        "description": "[ACTIVATED] Deal 30 damage to this Champion and Deal 40 damage to a Champion. [TRIGGER] If this Champion is defeated: Draw 2 cards.",
         "type": "air",
         "artwork": "thunderbird_crash.png"
     },
     {
         "card_name": "Spite",
-        "description": "[TRIGGER] If this card is discarded: Destroy 1 'Spite' then Add this card to Hand. [TRIGGER] If this card is destroyed: Discard 2 cards then Equip this card to a Slot.",
+        "description": "[TRIGGER] If this card is discarded: Destroy 1 copy of 'Spite' you control then Add this card to the Hand. [TRIGGER] If this card is destroyed: Discard 2 cards then Equip this card to a Slot.",
         "type": "fire",
         "artwork": "spite.png"
     },
     {
         "card_name": "Quickfire Gauntlet",
-        "description": "[ACTIVATED] Return this card to Hand then Discard a card and Deal 20 damage to a Champion. [TRIGGER] When this card is equipped: You may equip an Equipment to this Champion.",
+        "description": "[ACTIVATED] Return this card to the Hand then Discard 1 card and Deal 20 damage to a Champion. [TRIGGER] If this card is equipped: you can Equip 1 Equipment to this Champion.",
         "type": "earth",
         "artwork": "quickfire_gauntlet.png"
     },
     {
         "card_name": "Siren's Conch",
-        "description": "[ACTIVATED] Attach an Equipment on the Field to this card then Destroy all Equipment equipped to this Champion and Deal 10 damage to this Champion.",
+        "description": "[ACTIVATED] Attach 1 Equipment on the Field to this card then Destroy all Equipment equipped to this Champion and Deal 10 damage to this Champion.",
         "type": "water",
         "artwork": "sirens_conch.png"
     },
     {
         "card_name": "Human Shield",
-        "description": "[TRIGGER] When this card is sent to Grave: you can Equip an Equipment.",
+        "description": "[TRIGGER] If this card is sent to the Grave: you can Equip 1 Equipment.",
         "type": "earth",
         "artwork": "human_shield.png"
     },
     {
         "card_name": "Agido",
-        "description": "[TRIGGER] When this card is sent to Grave: Send the top 5 cards of each Deck to Grave.",
+        "description": "[TRIGGER] If this card is sent to the Grave: Send the top 5 cards of each Deck to the Grave.",
         "type": "earth",
         "artwork": "agido.png"
     },
     {
         "card_name": "Mummy Rush",
-        "description": "[ACTIVATED] Deal 30 damage to a Champion and Shuffle this card into the Deck. [TRIGGER] When this card is sent from Deck to Grave: Equip it to a Slot.",
+        "description": "[ACTIVATED] Deal 30 damage to a Champion and Shuffle this card into the Deck. [TRIGGER] If this card is sent from your Deck to the Grave: Equip this card to a Slot.",
         "type": "earth",
         "artwork": "mummy_rush.png"
     },
     {
         "card_name": "Phantom Exodus",
-        "description": "[ACTIVATED] Choose a Champion then Return all Equipment equipped to that Champion and this Champion to Hand then if you returned 4+ cards: Deal 20 damage to a Champion.",
+        "description": "[ACTIVATED] Choose a Champion then Return all Equipment equipped to that Champion and this Champion to the Hand then if you returned 4+ cards: Deal 20 damage to a Champion.",
         "type": "earth",
         "artwork": "phantom_exodus.png"
     }

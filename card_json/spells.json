@@ -32,13 +32,13 @@
     },
     {
         "card_name": "Recurring Visions",
-        "description": "[ACTIVATED] Add 1 Spell from your Grave to Hand.",
+        "description": "[ACTIVATED] Add 1 Spell from your Grave to the Hand.",
         "type": "spell",
         "artwork": "recurring_visions.png"
     },
     {
         "card_name": "Decoy",
-        "description": "[ACTIVATED] Add 1 'Decoy' from Deck to Hand. [TRIGGER] When this card is sent to the Grave: Draw 1 card.",
+        "description": "[ACTIVATED] Add 1 copy of 'Decoy' from your Deck to the Hand. [TRIGGER] If this card is sent to the Grave: Draw 1 card.",
         "type": "spell",
         "artwork": "decoy.png"
     },
@@ -50,19 +50,19 @@
     },
     {
         "card_name": "Useless Potion",
-        "description": "[ACTIVATED] Add 1 or more copies of 'Useless Potion' from Deck to Hand.",
+        "description": "[ACTIVATED] Add 1+ copies of 'Useless Potion' from your Deck to the Hand.",
         "type": "spell",
         "artwork": "useless_potion.png"
     },
     {
         "card_name": "Pressure",
-        "description": "[ACTIVATED] Deal 10 damage to a Champion then Return this card to the Hand then if you have 3 or more cards in Hand: Discard 1 card.",
+        "description": "[ACTIVATED] Deal 10 damage to a Champion then Return this card to the Hand then if you have 3+ cards in your Hand: Discard 1 card.",
         "type": "spell",
         "artwork": "pressure.png"
     },
     {
         "card_name": "Dagger Upgrade",
-        "description": "[ACTIVATED] Discard 1 'Dagger' Equipment then Add 1 Equipment from Deck to Hand of the same element as the card discarded.",
+        "description": "[ACTIVATED] Discard 1 'Dagger' Equipment then Add 1 Equipment of the same element as the discarded card from your Deck to the Hand.",
         "type": "spell",
         "artwork": "dagger_upgrade.png"
     },
@@ -86,7 +86,7 @@
     },
     {
         "card_name": "Love Potion of Steadfast Bone",
-        "description": "[ACTIVATED] Discard 1 Earth Equipment then Add 1 Earth Equipment from Deck to Hand and Discard 1 card.",
+        "description": "[ACTIVATED] Discard 1 Earth Equipment then Add 1 Earth Equipment from your Deck to the Hand and Discard 1 card.",
         "type": "spell",
         "artwork": "love_potion_of_steadfast_bone.png"
     },
@@ -98,19 +98,19 @@
     },
     {
         "card_name": "Wild Shot",
-        "description": "[ACTIVATED] Discard 1 random card from your opponent’s Hand.",
+        "description": "[ACTIVATED] Discard 1 random card from your opponent's Hand.",
         "type": "spell",
         "artwork": "wild_shot.png"
     },
     {
         "card_name": "Dimension Recall",
-        "description": "[ACTIVATED] Discard 1 card then Shuffle 1 Equipment on the Field into the Deck.",
+        "description": "[ACTIVATED] Discard 1 card then Shuffle 1 Equipment from the Field into the Deck.",
         "type": "spell",
         "artwork": "dimension_recall.png"
     },
     {
         "card_name": "Elemental Blast",
-        "description": "[ACTIVATED] Discard any number of Equipment of the same element then Deal damage to a Champion equal to the number of Equipment discarded X 10.",
+        "description": "[ACTIVATED] Discard any number of Equipment of the same element then Deal damage to a Champion equal to 10 X the number of Equipment discarded.",
         "type": "spell",
         "artwork": "elemental_blast.png"
     },
@@ -122,43 +122,43 @@
     },
     {
         "card_name": "Tainted Elixir",
-        "description": "[ACTIVATED] Deal 10 damage to a Champion or if that Champion was healed during your opponents last turn: Deal 30 damage instead.",
+        "description": "[ACTIVATED] Deal 10 damage to a Champion or if that Champion was healed during your opponent's last turn: Deal 30 damage instead.",
         "type": "spell",
         "artwork": "tainted_elixir.png"
     },
     {
         "card_name": "Defiance of Death",
-        "description": "[ACTIVATED] If an Equipment equipped to your Champion was destroyed during your opponents last turn: Add that Equipment from Grave to Hand.",
+        "description": "[ACTIVATED] If 1+ Equipment equipped to your Champion were destroyed during your opponent's last turn: Add 1 of those Equipment from your Grave to the Hand.",
         "type": "spell",
         "artwork": "defiance_of_death.png"
     },
     {
         "card_name": "Copycat",
-        "description": "[ACTIVATED] If your opponent activated a Spell last turn: Apply that Spell's activated effect.",
+        "description": "[ACTIVATED] If your opponent activated 1+ Spells last turn: Apply 1 of those Spells' activated effect.",
         "type": "spell",
         "artwork": "copycat.png"
     },
     {
         "card_name": "Rewind",
-        "description": "[ACTIVATED] Equip 1 Equipment from your opponent's Grave to an opponent's Champion then you can Shuffle 1 Equipment from the Field into the Deck.",
+        "description": "[ACTIVATED] Equip 1 Equipment from your opponent's Grave to an enemy Champion then you can Shuffle 1 Equipment from the Field into the Deck.",
         "type": "spell",
         "artwork": "rewind.png"
     },
     {
         "card_name": "The Missing Ingredient",
-        "description": "[ACTIVATED] Discard 1 'Useless Potion' then Deal 40 damage to a Champion.",
+        "description": "[ACTIVATED] Discard 1 copy of 'Useless Potion' then Deal 40 damage to a Champion.",
         "type": "spell",
         "artwork": "the_missing_ingredient.png"
     },
     {
         "card_name": "Armor Up",
-        "description": "[ACTIVATED] Equip 1 'Extra Padding' from Deck to your Champion then Heal 10 damage from that Champion.",
+        "description": "[ACTIVATED] Equip 1 copy of 'Extra Padding' from your Deck to your Champion then Heal 10 damage from that Champion.",
         "type": "spell",
         "artwork": "armor_up.png"
     },
     {
         "card_name": "Rank Your Friends",
-        "description": "[ACTIVATED] Look at the top 5 cards of your Deck and place them back in any order then Draw a card.",
+        "description": "[ACTIVATED] Look at the top 5 cards of your Deck and Place them back in any order then Draw 1 card.",
         "type": "spell",
         "artwork": "rank_your_friends.png"
     },
@@ -176,19 +176,19 @@
     },
     {
         "card_name": "Wealth Tax",
-        "description": "[ACTIVATED] Deal 10 damage to each Champion for each of their Slots",
+        "description": "[ACTIVATED] Deal damage to each Champion equal to 10 X the number of their Slots.",
         "type": "spell",
         "artwork": "wealth_tax.png"
     },
     {
         "card_name": "Infection",
-        "description": "[ACTIVATED] Destroy 1 Earth Equipment equipped to your Champion then you can Equip 'Popping Spores' from Grave to that Champion",
+        "description": "[ACTIVATED] Destroy 1 Earth Equipment equipped to your Champion then you can Equip 1 copy of 'Popping Spores' from your Grave to that Champion.",
         "type": "spell",
         "artwork": "infection.png"
     },
     {
         "card_name": "Puppy Mill",
-        "description": "[ACTIVATED] Send the top two cards of your opponent's Deck to the Grave.",
+        "description": "[ACTIVATED] Send the top 2 cards of your opponent's Deck to the Grave.",
         "type": "spell",
         "artwork": "puppy_mill.png"
     },
@@ -200,13 +200,13 @@
     },
     {
         "card_name": "Persnickety",
-        "description": "[ACTIVATED] Shuffle any number of cards from your Hand into Deck then Draw the same number of cards.",
+        "description": "[ACTIVATED] Shuffle any number of cards from your Hand into the Deck then Draw the same number of cards you shuffled.",
         "type": "spell",
         "artwork": "persnickety.png"
     },
     {
         "card_name": "Crunch Time",
-        "description": "[ACTIVATED] Draw 3 cards then Discard 1 card for each Champion you control.",
+        "description": "[ACTIVATED] Draw 3 cards then Discard cards equal to the number of Champions you control.",
         "type": "spell",
         "artwork": "crunch_time.png"
     },
@@ -218,25 +218,25 @@
     },
     {
         "card_name": "Soulbound",
-        "description": "[ACTIVATED] Select 2 Champions: any damage dealt to one is instead dealt to the other until the end of your next turn.",
+        "description": "[ACTIVATED] Choose 2 Champions: any damage dealt to one is instead dealt to the other until the end of your next turn.",
         "type": "spell",
         "artwork": "soulbound.png"
     },
     {
         "card_name": "Meditation",
-        "description": "[ACTIVATED] Draw cards equal to the number of 'Meditation' in your Grave +1.",
+        "description": "[ACTIVATED] Draw cards equal to the number of copies of 'Meditation' in your Grave +1.",
         "type": "spell",
         "artwork": "meditation.png"
     },
     {
         "card_name": "Fireball Barrage",
-        "description": "[ACTIVATED] Deal damage to a Champion equal to 20 X the number of 'Fireball Barrage' in your Grave.",
+        "description": "[ACTIVATED] Deal damage to a Champion equal to 20 X the number of copies of 'Fireball Barrage' in your Grave.",
         "type": "spell",
         "artwork": "fireball_barrage.png"
     },
     {
         "card_name": "Warlock's Foresight",
-        "description": "[ACTIVATED] Draw cards equal to the number of Spells in your Grave then Discard the same number of cards.",
+        "description": "[ACTIVATED] Draw cards equal to the number of Spells in your Grave then Discard the same number of cards you drew.",
         "type": "spell",
         "artwork": "warlocks_foresight.png"
     },
@@ -254,49 +254,49 @@
     },
     {
         "card_name": "Medusa's Head",
-        "description": "[ACTIVATED] If your opponent activated an Equipment effect last turn: Equip this card to an Earth Slot as an Earth Equipment and while this card is on the Field that Equipment cannot be activated.",
+        "description": "[ACTIVATED] If your opponent activated 1+ Equipment effects last turn: Equip this card to an Earth Slot as an Earth Equipment and while this card is on the Field: 1 of those Equipment cannot be activated.",
         "type": "spell",
         "artwork": "medusas_head.png"
     },
     {
         "card_name": "Mind Control",
-        "description": "[ACTIVATED] If your opponent has a Champion with exactly 10 health remaining: Take control of that Champion.",
+        "description": "[ACTIVATED] If your opponent has 1+ Champions with exactly 10 health remaining: Take control of 1 of those Champions.",
         "type": "spell",
         "artwork": "mind_control.png"
     },
     {
         "card_name": "Clay Golem",
-        "description": "[ACTIVATED] Discard 1 card then Place this card as a Champion with 30 Health.",
+        "description": "[ACTIVATED] Discard 1 card then Place this card as a Champion with 30 health.",
         "type": "spell",
         "artwork": "clay_golem.png"
     },
     {
         "card_name": "Trend Hopper",
-        "description": "[ACTIVATED] If your opponent activated a Spell last turn: Add 1 or more copies of that Spell from Deck to Hand.",
+        "description": "[ACTIVATED] If your opponent activated 1+ Spells last turn: Add 1+ copies of that Spell from your Deck to the Hand.",
         "type": "spell",
         "artwork": "trend_hopper.png"
     },
     {
         "card_name": "Infiltration",
-        "description": "[ACTIVATED] If your opponent equipped an Equipment last turn: Discard an Equipment of the same element then Deal 20 damage to each enemy Champion.",
+        "description": "[ACTIVATED] If your opponent equipped 1 Equipment last turn: Discard 1 Equipment of the same element then Deal 20 damage to each enemy Champion.",
         "type": "spell",
         "artwork": "infiltration.png"
     },
     {
         "card_name": "Diamond Gemstone",
-        "description": "[ACTIVATED] Equip this card to a Slot as an Equipment of that Slot's element. [TRIGGER] When this card is destroyed: Deal 10 damage to a Champion.",
+        "description": "[ACTIVATED] Equip this card to a Slot as an Equipment of that Slot's element. [TRIGGER] If this card is destroyed: Deal 10 damage to a Champion.",
         "type": "spell",
         "artwork": "diamond_gemstone.png"
     },
     {
         "card_name": "Cobbled Club",
-        "description": "[ACTIVATED] Equip the top card of your Deck Facedown to a Slot as an Equipment of that slot's element.",
+        "description": "[ACTIVATED] Equip the top card of your Deck facedown to a Slot as an Equipment of that Slot's element.",
         "type": "spell",
         "artwork": "cobbled_club.png"
     },
     {
         "card_name": "Another Stoned Bird",
-        "description": "[TRIGGER] If this card is discarded while you have 1+ cards in Hand: Return this card to the Hand then Discard 2 cards.",
+        "description": "[TRIGGER] If this card is discarded while you have 1+ cards in your Hand: Return this card to the Hand then Discard 2 cards.",
         "type": "spell",
         "artwork": "another_stoned_bird.png"
     },
@@ -308,19 +308,19 @@
     },
     {
         "card_name": "Mimic",
-        "description": "[Activated] Equip to a Slot as an Equipment of the corresponding element. [PASSIVE] Gains the name(s) of Equipment equipped to this Champion.",
+        "description": "[ACTIVATED] Equip this card to a Slot as an Equipment of that Slot's element. [PASSIVE] Gains the name(s) of Equipment equipped to this Champion.",
         "type": "spell",
         "artwork": "mimic.png"
     },
     {
         "card_name": "Twisted Compulsion",
-        "description": "[ACTIVATED] Choose an Equipment: your opponent must activate that Equipment next turn if able.",
+        "description": "[ACTIVATED] Choose 1 Equipment: your opponent must Activate that Equipment next turn if able.",
         "type": "spell",
         "artwork": "twisted_compulsion.png"
     },
     {
         "card_name": "Intermezzo",
-        "description": "[ACTIVATED] Deal 10 damage to a Champion then Activate a Spell.",
+        "description": "[ACTIVATED] Deal 10 damage to a Champion then Activate 1 Spell.",
         "type": "spell",
         "artwork": "intermezzo.png"
     },
@@ -332,19 +332,19 @@
     },
     {
         "card_name": "All In",
-        "description": "[ACTIVATED] Discard a Spell then your opponent may Discard a Spell with the same name. If they do they Draw 3 cards Else you Draw 3 cards.",
+        "description": "[ACTIVATED] Discard 1 Spell then your opponent can Discard 1 Spell with the same name; If they do: they Draw 3 cards; Else: you Draw 3 cards.",
         "type": "spell",
         "artwork": "all_in.png"
     },
     {
         "card_name": "Rainbow Butterfly Dagger",
-        "description": "[ACTIVATED] Equip this card to a Slot as an Equipment of the corresponding element. [TRIGGER] If a 'Dagger' Equipment is activated: Send a 'Dagger' card from Deck to Grave and Deal 10 damage to a Champion.",
+        "description": "[ACTIVATED] Equip this card to a Slot as an Equipment of that Slot's element. [TRIGGER] If 1 'Dagger' Equipment is activated: Send 1 'Dagger' card from your Deck to the Grave and Deal 10 damage to a Champion.",
         "type": "spell",
         "artwork": "rainbow_butterfly_dagger.png"
     },
     {
         "card_name": "Dagger Toss",
-        "description": "[ACTIVATED] Deal 10 damage to a Champion for each different element of 'Dagger' Equipment on your Field or in your Grave.",
+        "description": "[ACTIVATED] Deal damage to a Champion equal to 10 X the number of different elements of 'Dagger' Equipment on your Field or in your Grave.",
         "type": "spell",
         "artwork": "dagger_toss.png"
     }

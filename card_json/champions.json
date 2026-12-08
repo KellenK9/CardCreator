@@ -120,7 +120,7 @@
     {
         "card_name": "Sovereign of the Southern Spires",
         "health": "100",
-        "description": "[TRIGGER] When this Champion is defeated: both players Draw 2 cards.",
+        "description": "[TRIGGER] If this Champion is defeated: both players Draw 2 cards.",
         "slot1": "air",
         "slot2": "none",
         "slot3": "air",
@@ -129,7 +129,7 @@
     {
         "card_name": "Tavern Hopper",
         "health": "130",
-        "description": "[ACTIVATED] Heal 10 damage from each of your Earth Champions then Deal 20 damage to 'Tavern Hopper'.",
+        "description": "[ACTIVATED] Heal 10 damage from each of your Earth Champions then Deal 20 damage to this Champion.",
         "slot1": "none",
         "slot2": "earth",
         "slot3": "none",
@@ -147,7 +147,7 @@
     {
         "card_name": "Orpheus",
         "health": "130",
-        "description": "[ACTIVATED] Shuffle 1 Earth Equipment from your Grave into Deck.",
+        "description": "[ACTIVATED] Shuffle 1 Earth Equipment from your Grave into the Deck.",
         "slot1": "none",
         "slot2": "earth",
         "slot3": "none",
@@ -156,7 +156,7 @@
     {
         "card_name": "Ares",
         "health": "140",
-        "description": "[ACTIVATED] Add 1 or more 'Wild Shot' from Deck to Hand.",
+        "description": "[ACTIVATED] Add 1+ copies of 'Wild Shot' from your Deck to the Hand.",
         "slot1": "none",
         "slot2": "fire",
         "slot3": "none",
@@ -165,7 +165,7 @@
     {
         "card_name": "Circe",
         "health": "140",
-        "description": "[ACTIVATED] Shuffle 1 or more 'Useless Potion' from your Grave into Deck then Draw 1 card.",
+        "description": "[ACTIVATED] Shuffle 1+ copies of 'Useless Potion' from your Grave into the Deck then Draw 1 card.",
         "slot1": "none",
         "slot2": "air",
         "slot3": "none",
@@ -174,7 +174,7 @@
     {
         "card_name": "Scylla",
         "health": "140",
-        "description": "[ACTIVATED] Add 1 'Tainted Elixir' from your Grave to Hand.",
+        "description": "[ACTIVATED] Add 1 copy of 'Tainted Elixir' from your Grave to the Hand.",
         "slot1": "none",
         "slot2": "water",
         "slot3": "none",
@@ -183,7 +183,7 @@
     {
         "card_name": "Echo",
         "health": "140",
-        "description": "[ACTIVATED] Add 1 'Copycat' from your Deck or Grave to Hand then Discard 1 card.",
+        "description": "[ACTIVATED] Add 1 copy of 'Copycat' from your Deck or Grave to the Hand then Discard 1 card.",
         "slot1": "none",
         "slot2": "earth",
         "slot3": "none",
@@ -192,7 +192,7 @@
     {
         "card_name": "Chiron",
         "health": "80",
-        "description": "[ACTIVATED] Return all Equipment equipped to this Champion to Hand.",
+        "description": "[ACTIVATED] Return all Equipment equipped to this Champion to the Hand.",
         "slot1": "earth",
         "slot2": "none",
         "slot3": "earth",
@@ -228,7 +228,7 @@
     {
         "card_name": "Flameborn Fenrir",
         "health": "90",
-        "description": "[TRIGGER] When this Champion is defeated: Deal 30 damage to a Champion.",
+        "description": "[TRIGGER] If this Champion is defeated: Deal 30 damage to a Champion.",
         "slot1": "fire",
         "slot2": "none",
         "slot3": "fire",
@@ -237,7 +237,7 @@
     {
         "card_name": "Fenrir",
         "health": "90",
-        "description": "[TRIGGER] When this Champion is defeated: you can Destroy 1 Equipment on the Field.",
+        "description": "[TRIGGER] If this Champion is defeated: you can Destroy 1 Equipment on the Field.",
         "slot1": "earth",
         "slot2": "none",
         "slot3": "earth",
@@ -246,7 +246,7 @@
     {
         "card_name": "Mama Pufferfish",
         "health": "90",
-        "description": "[ACTIVATED] Add 1 'Poppin' Pufferfish' from Grave to Hand then Discard 1 card or Deal 10 damage to this Champion.",
+        "description": "[ACTIVATED] Add 1 copy of 'Poppin' Pufferfish' from your Grave to the Hand then Discard 1 card or Deal 10 damage to this Champion.",
         "slot1": "water",
         "slot2": "none",
         "slot3": "water",
@@ -255,7 +255,7 @@
     {
         "card_name": "Hestia",
         "health": "80",
-        "description": "[ACTIVATED] Destroy all Equipment equipped to this card then Draw a card and if you destroyed 2 cards: Deal 10 damage to each enemy Champion.",
+        "description": "[ACTIVATED] Destroy all Equipment equipped to this Champion then Draw 1 card and if you destroyed 2 cards: Deal 10 damage to each enemy Champion.",
         "slot1": "fire",
         "slot2": "none",
         "slot3": "fire",
@@ -264,7 +264,7 @@
     {
         "card_name": "Athena",
         "health": "130",
-        "description": "[ACTIVATED] Your opponent draws 1 card then look at your opponents Hand.",
+        "description": "[ACTIVATED] Your opponent draws 1 card then Look at your opponent's Hand.",
         "slot1": "none",
         "slot2": "air",
         "slot3": "none",
@@ -282,7 +282,7 @@
     {
         "card_name": "Mistborn Fenrir",
         "health": "90",
-        "description": "[TRIGGER] When this Champion is defeated: Add 1 card from Grave to Hand.",
+        "description": "[TRIGGER] If this Champion is defeated: Add 1 card from your Grave to the Hand.",
         "slot1": "water",
         "slot2": "none",
         "slot3": "water",
